@@ -1,6 +1,13 @@
 # MCP 配置迁移工具
 
-一套用于在新电脑上快速配置 Claude Code MCP 服务器的脚本和配置。
+一套用于在新电脑上快速配置 Claude Code MCP 服务器和技能的脚本和配置。
+
+## 快速导航
+
+| 仓库 | 用途 | 链接 |
+|------|------|------|
+| **mcp-setup** | MCP 服务器配置 | [GitHub](https://github.com/chuxinchen1129/mcp-setup) |
+| **claude-code-skills** | 自定义技能备份 | [GitHub](https://github.com/chuxinchen1129/claude-code-skills) |
 
 ## 包含的 MCP 服务器
 
@@ -16,48 +23,39 @@
 
 ## 快速安装
 
-### 方式一：一键安装（推荐）
+### 一键安装 MCP 配置
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/chenchuxin1129/mcp-setup/main/setup-mcp-all.sh)
+bash <(curl -s https://raw.githubusercontent.com/chuxinchen1129/mcp-setup/main/setup-mcp-all.sh)
 ```
 
-### 方式二：手动安装
+### 安装自定义技能
 
 ```bash
-# 克隆仓库
-git clone https://github.com/chenchuxin1129/mcp-setup.git
-cd mcp-setup
+# 克隆技能仓库
+git clone https://github.com/chuxinchen1129/claude-code-skills.git
+cd claude-code-skills
 
-# 运行安装脚本
-bash setup-mcp-all.sh
+# 运行备份脚本打包技能
+bash backup-skills.sh
+
+# 或直接复制技能到 ~/.agents/skills/
 ```
 
-## 安装脚本功能
+## 已配置的技能
 
-- ✅ 自动备份现有配置
-- ✅ 配置所有 MCP 服务器
-- ✅ 配置 Claude settings
-- ✅ 安装 Tavily 技能包
-- ✅ 支持环境变量自定义
+### Tavily 技能（自动安装）
+- search - 网页搜索
+- research - 深度研究
+- extract - 内容提取
+- crawl - 网站爬取
+- tavily-best-practices - 最佳实践
 
-## 自定义配置
-
-可以通过环境变量覆盖默认配置：
-
-```bash
-export TAVILY_API_KEY="your-key"
-export ZHIPU_API_KEY="your-key"
-export JIMENG_API_KEY="your-key"
-bash setup-mcp-all.sh
-```
-
-## 备份与恢复
-
-安装脚本会自动备份现有配置到：
-```
-~/.mcp-backup-YYYYMMDD-HHMMSS/
-```
+### 自定义技能
+- browser-auto - 浏览器自动化
+- browser-auto-v2 - 浏览器自动化 v2
+- casual-cron - Cron 任务调度
+- find-skills - 技能发现工具
 
 ## 文件说明
 
@@ -68,7 +66,7 @@ bash setup-mcp-all.sh
 
 ## 注意事项
 
-⚠️ **安全提示**：配置文件包含 API Key，请勿将 `mcp-config-backup.json` 提交到公开仓库。
+⚠️ **安全提示**：配置文件包含 API Key，请勿将敏感配置提交到公开仓库。
 
 ## 许可
 
