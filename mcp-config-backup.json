@@ -1,0 +1,81 @@
+{
+  "_comment": "MCP 配置完整备份 - chenchuxin",
+  "_note": "敏感信息已包含，请勿提交到公开仓库",
+  "version": "2026-03-01",
+  "mcp_servers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "type": "npx",
+      "description": "Upstash Context7 - 上下文记忆服务"
+    },
+    "douyin": {
+      "command": "douyin-mcp-server",
+      "args": [],
+      "type": "pipx",
+      "install": "pipx install douyin-mcp-server",
+      "description": "抖音 MCP 服务器"
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": ["-y", "@hisma/server-puppeteer"],
+      "type": "npx",
+      "description": "Puppeteer 浏览器自动化"
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"],
+      "type": "npx",
+      "description": "Chrome DevTools MCP"
+    },
+    "xhs": {
+      "command": "npx",
+      "args": ["-y", "@sillyl12324/xhs-mcp"],
+      "type": "npx",
+      "description": "小红书 MCP"
+    },
+    "jimeng": {
+      "command": "python3",
+      "args": ["-m", "jimeng_mcp.server"],
+      "type": "python",
+      "install": "pip install jimeng-mcp",
+      "env": {
+        "JIMENG_API_KEY": "caba20db2a8a62baa7c50e267a7e763c",
+        "JIMENG_API_URL": "https://jimeng1.duckcloud.fun/v1",
+        "JIMENG_MODEL": "jimeng-4.5"
+      },
+      "description": "即梦 AI 模型服务"
+    },
+    "zhipuai": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-zhipuai"],
+      "type": "npx",
+      "env": {
+        "ZHIPU_API_KEY": "4a0f1ae766e1407ca6df81d0b9158970.RJcBLQzKo78xvBc7"
+      },
+      "description": "智谱 AI MCP"
+    },
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "@tavily/mcp-server"],
+      "type": "npx",
+      "env": {
+        "TAVILY_API_KEY": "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"
+      },
+      "description": "Tavily 搜索 MCP"
+    }
+  },
+  "claude_settings": {
+    "ANTHROPIC_AUTH_TOKEN": "39936c85885144b9be5ae430c344c83f.5mmLz4tyBGiuMga2",
+    "ANTHROPIC_BASE_URL": "https://open.bigmodel.cn/api/anthropic",
+    "ANTHROPIC_MODEL": "glm-4.7",
+    "TAVILY_API_KEY": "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"
+  },
+  "skills": [
+    "crawl",
+    "extract",
+    "research",
+    "search",
+    "tavily-best-practices"
+  ]
+}
