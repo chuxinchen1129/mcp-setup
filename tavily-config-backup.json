@@ -1,0 +1,25 @@
+{
+  "_comment": "Tavily MCP 配置备份 - 复制到新电脑使用",
+  "mcp_server": {
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "@tavily/mcp-server"],
+      "env": {
+        "TAVILY_API_KEY": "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"
+      }
+    }
+  },
+  "claude_settings": {
+    "env": {
+      "TAVILY_API_KEY": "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"
+    }
+  },
+  "skills_to_install": [
+    "crawl",
+    "extract",
+    "research",
+    "search",
+    "tavily-best-practices"
+  ],
+  "install_command": "npx skills add -y -g tavily-ai/skills"
+}
